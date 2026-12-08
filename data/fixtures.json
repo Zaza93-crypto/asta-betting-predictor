@@ -1,14 +1,14 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-07T08:06:23Z",
+  "updated": "2026-12-08T01:58:20Z",
   "date_range": {
-    "from": "2026-12-07",
-    "to": "2026-12-14"
+    "from": "2026-12-08",
+    "to": "2026-12-15"
   },
   "league_report": {
     "Premier League": {
       "competition_code": "PL",
-      "upcoming_fixtures": 9
+      "upcoming_fixtures": 10
     },
     "La Liga": {
       "competition_code": "PD",
@@ -28,39 +28,6 @@
     }
   },
   "matches": [
-    {
-      "id": 558506,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
-      "home": "Venezia FC",
-      "away": "US Sassuolo Calcio",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 558503,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 564769,
-      "league": "La Liga",
-      "competition_code": "PD",
-      "date": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
-      "home": "Sevilla FC",
-      "away": "M\u00e1laga CF",
-      "pick": "Model pending",
-      "confidence": null
-    },
     {
       "id": 564698,
       "league": "La Liga",
@@ -139,17 +106,6 @@
       "confidence": null
     },
     {
-      "id": 565887,
-      "league": "Bundesliga",
-      "competition_code": "BL1",
-      "date": "2026-12-12T14:30:00Z",
-      "status": "TIMED",
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 565884,
       "league": "Bundesliga",
       "competition_code": "BL1",
@@ -179,6 +135,17 @@
       "status": "TIMED",
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 565887,
+      "league": "Bundesliga",
+      "competition_code": "BL1",
+      "date": "2026-12-12T14:30:00Z",
+      "status": "TIMED",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
       "pick": "Model pending",
       "confidence": null
     },
@@ -249,17 +216,6 @@
       "confidence": null
     },
     {
-      "id": 564779,
-      "league": "La Liga",
-      "competition_code": "PD",
-      "date": "2026-12-12T17:30:00Z",
-      "status": "TIMED",
-      "home": "M\u00e1laga CF",
-      "away": "FC Barcelona",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 565892,
       "league": "Bundesliga",
       "competition_code": "BL1",
@@ -271,6 +227,17 @@
       "confidence": null
     },
     {
+      "id": 564779,
+      "league": "La Liga",
+      "competition_code": "PD",
+      "date": "2026-12-12T17:30:00Z",
+      "status": "TIMED",
+      "home": "M\u00e1laga CF",
+      "away": "FC Barcelona",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560689,
       "league": "Premier League",
       "competition_code": "PL",
@@ -278,17 +245,6 @@
       "status": "TIMED",
       "home": "Manchester City FC",
       "away": "Chelsea FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 559598,
-      "league": "Ligue 1",
-      "competition_code": "FL1",
-      "date": "2026-12-12T19:45:00Z",
-      "status": "TIMED",
-      "home": "Stade Brestois 29",
-      "away": "ES Troyes AC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -337,6 +293,17 @@
       "confidence": null
     },
     {
+      "id": 559598,
+      "league": "Ligue 1",
+      "competition_code": "FL1",
+      "date": "2026-12-12T19:45:00Z",
+      "status": "TIMED",
+      "home": "Stade Brestois 29",
+      "away": "ES Troyes AC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 564785,
       "league": "La Liga",
       "competition_code": "PD",
@@ -370,35 +337,13 @@
       "confidence": null
     },
     {
-      "id": 560682,
-      "league": "Premier League",
-      "competition_code": "PL",
+      "id": 559601,
+      "league": "Ligue 1",
+      "competition_code": "FL1",
       "date": "2026-12-13T14:00:00Z",
       "status": "TIMED",
-      "home": "Sunderland AFC",
-      "away": "Nottingham Forest FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560685,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Everton FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 558495,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
-      "home": "FC Internazionale Milano",
-      "away": "Torino FC",
+      "home": "FC Lorient",
+      "away": "Lille OSC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -414,13 +359,35 @@
       "confidence": null
     },
     {
-      "id": 559601,
-      "league": "Ligue 1",
-      "competition_code": "FL1",
+      "id": 560685,
+      "league": "Premier League",
+      "competition_code": "PL",
       "date": "2026-12-13T14:00:00Z",
       "status": "TIMED",
-      "home": "FC Lorient",
-      "away": "Lille OSC",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Everton FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560682,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-13T14:00:00Z",
+      "status": "TIMED",
+      "home": "Sunderland AFC",
+      "away": "Nottingham Forest FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558495,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-13T14:00:00Z",
+      "status": "TIMED",
+      "home": "FC Internazionale Milano",
+      "away": "Torino FC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -458,17 +425,6 @@
       "confidence": null
     },
     {
-      "id": 565891,
-      "league": "Bundesliga",
-      "competition_code": "BL1",
-      "date": "2026-12-13T16:30:00Z",
-      "status": "TIMED",
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Bayern M\u00fcnchen",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 560687,
       "league": "Premier League",
       "competition_code": "PL",
@@ -476,6 +432,17 @@
       "status": "TIMED",
       "home": "Coventry City FC",
       "away": "Aston Villa FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 565891,
+      "league": "Bundesliga",
+      "competition_code": "BL1",
+      "date": "2026-12-13T16:30:00Z",
+      "status": "TIMED",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Bayern M\u00fcnchen",
       "pick": "Model pending",
       "confidence": null
     },
@@ -553,6 +520,50 @@
       "status": "TIMED",
       "home": "Real Madrid CF",
       "away": "CA Osasuna",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558497,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-14T17:30:00Z",
+      "status": "TIMED",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558496,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-14T19:45:00Z",
+      "status": "TIMED",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 564778,
+      "league": "La Liga",
+      "competition_code": "PD",
+      "date": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "RC Celta de Vigo",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560684,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
       "pick": "Model pending",
       "confidence": null
     }
