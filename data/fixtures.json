@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-10T02:59:10Z",
+  "updated": "2026-12-10T22:39:34Z",
   "date_range": {
     "from": "2026-12-10",
     "to": "2026-12-17"
@@ -249,17 +249,6 @@
       "confidence": null
     },
     {
-      "id": 558490,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-12T19:45:00Z",
-      "status": "TIMED",
-      "home": "Como 1907",
-      "away": "Bologna FC 1909",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 559597,
       "league": "Ligue 1",
       "competition_code": "FL1",
@@ -289,6 +278,17 @@
       "status": "TIMED",
       "home": "OGC Nice",
       "away": "Racing Club de Lens",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558490,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-12T19:45:00Z",
+      "status": "TIMED",
+      "home": "Como 1907",
+      "away": "Bologna FC 1909",
       "pick": "Model pending",
       "confidence": null
     },
