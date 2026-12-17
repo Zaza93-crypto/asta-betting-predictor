@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-17T05:50:09Z",
+  "updated": "2026-12-17T13:00:24Z",
   "date_range": {
     "from": "2026-12-17",
     "to": "2026-12-24"
@@ -293,17 +293,6 @@
       "confidence": null
     },
     {
-      "id": 558488,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 560697,
       "league": "Premier League",
       "competition_code": "PL",
@@ -322,6 +311,17 @@
       "status": "TIMED",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558488,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "home": "Venezia FC",
+      "away": "AC Monza",
       "pick": "Model pending",
       "confidence": null
     },
