@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-19T05:09:41Z",
+  "updated": "2026-12-19T12:02:50Z",
   "date_range": {
     "from": "2026-12-19",
     "to": "2026-12-26"
@@ -73,17 +73,6 @@
       "confidence": null
     },
     {
-      "id": 565901,
-      "league": "Bundesliga",
-      "competition_code": "BL1",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 565899,
       "league": "Bundesliga",
       "competition_code": "BL1",
@@ -106,6 +95,28 @@
       "confidence": null
     },
     {
+      "id": 565901,
+      "league": "Bundesliga",
+      "competition_code": "BL1",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560696,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560692,
       "league": "Premier League",
       "competition_code": "PL",
@@ -124,17 +135,6 @@
       "status": "TIMED",
       "home": "AFC Bournemouth",
       "away": "Coventry City FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560696,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -238,6 +238,17 @@
       "confidence": null
     },
     {
+      "id": 558488,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "home": "Venezia FC",
+      "away": "AC Monza",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560697,
       "league": "Premier League",
       "competition_code": "PL",
@@ -256,17 +267,6 @@
       "status": "TIMED",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 558488,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home": "Venezia FC",
-      "away": "AC Monza",
       "pick": "Model pending",
       "confidence": null
     },
