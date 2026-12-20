@@ -1,6 +1,6 @@
 {
   "model_version": "asta-v3-final-walkforward-logistic",
-  "updated_at": "2026-12-20T12:44:51.704501+00:00",
+  "updated_at": "2026-12-20T17:21:23.273575+00:00",
   "predictions": [
     {
       "fixture_id": "565820",
@@ -12194,7 +12194,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12219,7 +12219,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12244,7 +12244,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12269,7 +12269,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12294,7 +12294,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12319,7 +12319,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12344,7 +12344,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12369,7 +12369,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12394,7 +12394,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12419,7 +12419,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12444,7 +12444,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12469,7 +12469,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12494,7 +12494,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12519,7 +12519,7 @@
       "decision": "WATCH",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T12:12:30.339969+00:00",
+      "generated_at": "2026-12-20T17:21:23.273575+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12527,27 +12527,5 @@
       "correct": null,
       "resolved_at": null
     }
-  ],
-  "performance": {
-    "tracked": 0,
-    "correct": 0,
-    "accuracy": null,
-    "confidence_bands": {
-      "HIGH_65_PLUS": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "MEDIUM_55_64": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "LOW_UNDER_55": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      }
-    }
-  }
+  ]
 }
