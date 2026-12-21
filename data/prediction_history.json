@@ -1,6 +1,6 @@
 {
   "model_version": "asta-v3-final-walkforward-logistic",
-  "updated_at": "2026-12-20T21:50:52.017905+00:00",
+  "updated_at": "2026-12-21T05:38:12.839858+00:00",
   "predictions": [
     {
       "fixture_id": "565820",
@@ -12319,7 +12319,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12344,7 +12344,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12369,7 +12369,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12394,7 +12394,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12419,7 +12419,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12444,7 +12444,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12469,7 +12469,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12494,7 +12494,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12519,7 +12519,82 @@
       "decision": "WATCH",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-20T21:35:40.201992+00:00",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560706",
+      "date": "2026-12-27T14:00:00Z",
+      "competition": "Premier League",
+      "home_team": "Coventry City FC",
+      "away_team": "Chelsea FC",
+      "probabilities": {
+        "home_win": 38.31,
+        "draw": 37.7,
+        "away_win": 23.99
+      },
+      "prediction": "HOME WIN",
+      "confidence_percent": 38.31,
+      "confidence_band": "LOW_UNDER_55",
+      "decision": "SKIP",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560703",
+      "date": "2026-12-27T16:30:00Z",
+      "competition": "Premier League",
+      "home_team": "Manchester United FC",
+      "away_team": "Nottingham Forest FC",
+      "probabilities": {
+        "home_win": 46.05,
+        "draw": 32.11,
+        "away_win": 21.84
+      },
+      "prediction": "HOME WIN",
+      "confidence_percent": 46.05,
+      "confidence_band": "LOW_UNDER_55",
+      "decision": "SKIP",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560704",
+      "date": "2026-12-27T19:00:00Z",
+      "competition": "Premier League",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Arsenal FC",
+      "probabilities": {
+        "home_win": 13.99,
+        "draw": 28.18,
+        "away_win": 57.84
+      },
+      "prediction": "AWAY WIN",
+      "confidence_percent": 57.84,
+      "confidence_band": "MEDIUM_55_64",
+      "decision": "WATCH",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-21T05:38:12.839858+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12527,27 +12602,5 @@
       "correct": null,
       "resolved_at": null
     }
-  ],
-  "performance": {
-    "tracked": 0,
-    "correct": 0,
-    "accuracy": null,
-    "confidence_bands": {
-      "HIGH_65_PLUS": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "MEDIUM_55_64": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "LOW_UNDER_55": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      }
-    }
-  }
+  ]
 }
