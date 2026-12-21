@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-21T05:38:11Z",
+  "updated": "2026-12-21T15:16:13Z",
   "date_range": {
     "from": "2026-12-21",
     "to": "2026-12-28"
@@ -62,6 +62,17 @@
       "confidence": null
     },
     {
+      "id": 560709,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560705,
       "league": "Premier League",
       "competition_code": "PL",
@@ -80,17 +91,6 @@
       "status": "TIMED",
       "home": "Ipswich Town FC",
       "away": "Brentford FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560709,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
       "pick": "Model pending",
       "confidence": null
     },
