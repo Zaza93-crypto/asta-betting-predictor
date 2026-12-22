@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-22T00:33:25Z",
+  "updated": "2026-12-22T13:58:44Z",
   "date_range": {
     "from": "2026-12-22",
     "to": "2026-12-29"
@@ -40,6 +40,17 @@
       "confidence": null
     },
     {
+      "id": 560708,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560709,
       "league": "Premier League",
       "competition_code": "PL",
@@ -69,17 +80,6 @@
       "status": "TIMED",
       "home": "Ipswich Town FC",
       "away": "Brentford FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560708,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
       "pick": "Model pending",
       "confidence": null
     },
