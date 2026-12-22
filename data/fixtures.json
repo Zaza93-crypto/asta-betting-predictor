@@ -1,18 +1,18 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-21T15:16:13Z",
+  "updated": "2026-12-22T00:33:25Z",
   "date_range": {
-    "from": "2026-12-21",
-    "to": "2026-12-28"
+    "from": "2026-12-22",
+    "to": "2026-12-29"
   },
   "league_report": {
     "Premier League": {
       "competition_code": "PL",
-      "upcoming_fixtures": 11
+      "upcoming_fixtures": 10
     },
     "La Liga": {
       "competition_code": "PD",
-      "upcoming_fixtures": 1
+      "upcoming_fixtures": 0
     },
     "Serie A": {
       "competition_code": "SA",
@@ -28,28 +28,6 @@
     }
   },
   "matches": [
-    {
-      "id": 560701,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 564788,
-      "league": "La Liga",
-      "competition_code": "PD",
-      "date": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompi\u00e9",
-      "pick": "Model pending",
-      "confidence": null
-    },
     {
       "id": 560702,
       "league": "Premier League",
