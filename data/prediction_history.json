@@ -1,6 +1,6 @@
 {
   "model_version": "asta-v3-final-walkforward-logistic",
-  "updated_at": "2026-12-22T23:27:02.773384+00:00",
+  "updated_at": "2026-12-23T05:58:51.427800+00:00",
   "predictions": [
     {
       "fixture_id": "565820",
@@ -12369,7 +12369,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12394,7 +12394,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12419,7 +12419,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12444,7 +12444,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12469,7 +12469,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12494,7 +12494,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12519,7 +12519,7 @@
       "decision": "WATCH",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12544,7 +12544,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12569,7 +12569,7 @@
       "decision": "SKIP",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12594,7 +12594,82 @@
       "decision": "WATCH",
       "eligible_for_primary_picks": false,
       "model_version": "asta-v3-final-walkforward-logistic",
-      "generated_at": "2026-12-22T23:04:34.866818+00:00",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560716",
+      "date": "2026-12-29T19:30:00Z",
+      "competition": "Premier League",
+      "home_team": "Hull City AFC",
+      "away_team": "Leeds United FC",
+      "probabilities": {
+        "home_win": 33.73,
+        "draw": 36.88,
+        "away_win": 29.39
+      },
+      "prediction": "DRAW",
+      "confidence_percent": 36.88,
+      "confidence_band": "LOW_UNDER_55",
+      "decision": "SKIP",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560719",
+      "date": "2026-12-29T19:30:00Z",
+      "competition": "Premier League",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "home_win": 16.96,
+        "draw": 42.51,
+        "away_win": 40.53
+      },
+      "prediction": "DRAW",
+      "confidence_percent": 42.51,
+      "confidence_band": "LOW_UNDER_55",
+      "decision": "SKIP",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
+      "result_status": "PENDING_RESULT",
+      "actual_result": null,
+      "actual_home_goals": null,
+      "actual_away_goals": null,
+      "correct": null,
+      "resolved_at": null
+    },
+    {
+      "fixture_id": "560720",
+      "date": "2026-12-29T20:15:00Z",
+      "competition": "Premier League",
+      "home_team": "Everton FC",
+      "away_team": "Manchester City FC",
+      "probabilities": {
+        "home_win": 13.91,
+        "draw": 26.81,
+        "away_win": 59.28
+      },
+      "prediction": "AWAY WIN",
+      "confidence_percent": 59.28,
+      "confidence_band": "MEDIUM_55_64",
+      "decision": "WATCH",
+      "eligible_for_primary_picks": false,
+      "model_version": "asta-v3-final-walkforward-logistic",
+      "generated_at": "2026-12-23T05:58:51.427800+00:00",
       "result_status": "PENDING_RESULT",
       "actual_result": null,
       "actual_home_goals": null,
@@ -12602,27 +12677,5 @@
       "correct": null,
       "resolved_at": null
     }
-  ],
-  "performance": {
-    "tracked": 0,
-    "correct": 0,
-    "accuracy": null,
-    "confidence_bands": {
-      "HIGH_65_PLUS": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "MEDIUM_55_64": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      },
-      "LOW_UNDER_55": {
-        "matches": 0,
-        "correct": 0,
-        "accuracy": null
-      }
-    }
-  }
+  ]
 }
