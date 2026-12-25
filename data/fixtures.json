@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-25T13:43:59Z",
+  "updated": "2026-12-25T22:52:52Z",
   "date_range": {
     "from": "2026-12-25",
     "to": "2027-01-01"
@@ -172,6 +172,17 @@
       "confidence": null
     },
     {
+      "id": 560717,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560713,
       "league": "Premier League",
       "competition_code": "PL",
@@ -201,17 +212,6 @@
       "status": "TIMED",
       "home": "Crystal Palace FC",
       "away": "AFC Bournemouth",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560717,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home": "Manchester United FC",
-      "away": "Sunderland AFC",
       "pick": "Model pending",
       "confidence": null
     },
