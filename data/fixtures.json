@@ -1,14 +1,14 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-25T22:52:52Z",
+  "updated": "2026-12-26T05:51:13Z",
   "date_range": {
-    "from": "2026-12-25",
-    "to": "2027-01-01"
+    "from": "2026-12-26",
+    "to": "2027-01-02"
   },
   "league_report": {
     "Premier League": {
       "competition_code": "PL",
-      "upcoming_fixtures": 20
+      "upcoming_fixtures": 21
     },
     "La Liga": {
       "competition_code": "PD",
@@ -40,6 +40,28 @@
       "confidence": null
     },
     {
+      "id": 560708,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560711,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560709,
       "league": "Premier League",
       "competition_code": "PL",
@@ -58,28 +80,6 @@
       "status": "TIMED",
       "home": "Everton FC",
       "away": "Sunderland AFC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560711,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560708,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -139,17 +139,6 @@
       "confidence": null
     },
     {
-      "id": 560719,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 560716,
       "league": "Premier League",
       "competition_code": "PL",
@@ -161,6 +150,17 @@
       "confidence": null
     },
     {
+      "id": 560719,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-29T19:30:00Z",
+      "status": "TIMED",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560720,
       "league": "Premier League",
       "competition_code": "PL",
@@ -168,6 +168,28 @@
       "status": "TIMED",
       "home": "Everton FC",
       "away": "Manchester City FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560712,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560721,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
       "pick": "Model pending",
       "confidence": null
     },
@@ -205,28 +227,6 @@
       "confidence": null
     },
     {
-      "id": 560721,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560712,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 560718,
       "league": "Premier League",
       "competition_code": "PL",
@@ -245,6 +245,17 @@
       "status": "TIMED",
       "home": "Aston Villa FC",
       "away": "Liverpool FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560724,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2027-01-01T20:00:00Z",
+      "status": "TIMED",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
       "pick": "Model pending",
       "confidence": null
     }
