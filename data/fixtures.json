@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-27T05:42:51Z",
+  "updated": "2026-12-27T13:14:16Z",
   "date_range": {
     "from": "2026-12-27",
     "to": "2027-01-03"
@@ -95,6 +95,17 @@
       "confidence": null
     },
     {
+      "id": 560717,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560713,
       "league": "Premier League",
       "competition_code": "PL",
@@ -124,17 +135,6 @@
       "status": "TIMED",
       "home": "Crystal Palace FC",
       "away": "AFC Bournemouth",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560717,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home": "Manchester United FC",
-      "away": "Sunderland AFC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -392,17 +392,6 @@
       "confidence": null
     },
     {
-      "id": 559590,
-      "league": "Ligue 1",
-      "competition_code": "FL1",
-      "date": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "home": "AS Monaco FC",
-      "away": "OGC Nice",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 559588,
       "league": "Ligue 1",
       "competition_code": "FL1",
@@ -410,6 +399,17 @@
       "status": "TIMED",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 559590,
+      "league": "Ligue 1",
+      "competition_code": "FL1",
+      "date": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "home": "AS Monaco FC",
+      "away": "OGC Nice",
       "pick": "Model pending",
       "confidence": null
     }
