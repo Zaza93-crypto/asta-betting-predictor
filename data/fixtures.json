@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updated": "2026-12-31T06:18:23Z",
+  "updated": "2026-12-31T19:49:53Z",
   "date_range": {
     "from": "2026-12-31",
     "to": "2027-01-07"
@@ -95,6 +95,17 @@
       "confidence": null
     },
     {
+      "id": 560726,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 560729,
       "league": "Premier League",
       "competition_code": "PL",
@@ -135,17 +146,6 @@
       "status": "TIMED",
       "home": "Brentford FC",
       "away": "Crystal Palace FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560726,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "home": "Sunderland AFC",
-      "away": "Hull City AFC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -216,17 +216,6 @@
       "confidence": null
     },
     {
-      "id": 559589,
-      "league": "Ligue 1",
-      "competition_code": "FL1",
-      "date": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "home": "Toulouse FC",
-      "away": "Angers SCO",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 564805,
       "league": "La Liga",
       "competition_code": "PD",
@@ -271,6 +260,17 @@
       "confidence": null
     },
     {
+      "id": 559589,
+      "league": "Ligue 1",
+      "competition_code": "FL1",
+      "date": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 558476,
       "league": "Serie A",
       "competition_code": "SA",
@@ -289,17 +289,6 @@
       "status": "TIMED",
       "home": "Villarreal CF",
       "away": "Sevilla FC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 558470,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2027-01-03T14:00:00Z",
-      "status": "TIMED",
-      "home": "Como 1907",
-      "away": "US Lecce",
       "pick": "Model pending",
       "confidence": null
     },
@@ -333,6 +322,17 @@
       "status": "TIMED",
       "home": "Chelsea FC",
       "away": "Newcastle United FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 558470,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "home": "Como 1907",
+      "away": "US Lecce",
       "pick": "Model pending",
       "confidence": null
     },
@@ -392,17 +392,6 @@
       "confidence": null
     },
     {
-      "id": 564802,
-      "league": "La Liga",
-      "competition_code": "PD",
-      "date": "2027-01-03T17:30:00Z",
-      "status": "TIMED",
-      "home": "M\u00e1laga CF",
-      "away": "Elche CF",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 564801,
       "league": "La Liga",
       "competition_code": "PD",
@@ -414,13 +403,13 @@
       "confidence": null
     },
     {
-      "id": 559585,
-      "league": "Ligue 1",
-      "competition_code": "FL1",
-      "date": "2027-01-03T19:45:00Z",
+      "id": 564802,
+      "league": "La Liga",
+      "competition_code": "PD",
+      "date": "2027-01-03T17:30:00Z",
       "status": "TIMED",
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain FC",
+      "home": "M\u00e1laga CF",
+      "away": "Elche CF",
       "pick": "Model pending",
       "confidence": null
     },
@@ -432,6 +421,17 @@
       "status": "TIMED",
       "home": "Bologna FC 1909",
       "away": "Juventus FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 559585,
+      "league": "Ligue 1",
+      "competition_code": "FL1",
+      "date": "2027-01-03T19:45:00Z",
+      "status": "TIMED",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain FC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -458,17 +458,6 @@
       "confidence": null
     },
     {
-      "id": 558461,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2027-01-05T17:30:00Z",
-      "status": "TIMED",
-      "home": "Genoa CFC",
-      "away": "AC Monza",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 558462,
       "league": "Serie A",
       "competition_code": "SA",
@@ -480,24 +469,13 @@
       "confidence": null
     },
     {
-      "id": 560736,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2027-01-05T19:30:00Z",
+      "id": 558461,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2027-01-05T17:30:00Z",
       "status": "TIMED",
-      "home": "Nottingham Forest FC",
-      "away": "Hull City AFC",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560738,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2027-01-05T19:30:00Z",
-      "status": "TIMED",
-      "home": "Everton FC",
-      "away": "Aston Villa FC",
+      "home": "Genoa CFC",
+      "away": "AC Monza",
       "pick": "Model pending",
       "confidence": null
     },
@@ -520,6 +498,28 @@
       "status": "TIMED",
       "home": "Arsenal FC",
       "away": "Brentford FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560736,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED",
+      "home": "Nottingham Forest FC",
+      "away": "Hull City AFC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560738,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED",
+      "home": "Everton FC",
+      "away": "Aston Villa FC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -557,17 +557,6 @@
       "confidence": null
     },
     {
-      "id": 558468,
-      "league": "Serie A",
-      "competition_code": "SA",
-      "date": "2027-01-06T14:00:00Z",
-      "status": "TIMED",
-      "home": "US Lecce",
-      "away": "Parma Calcio 1913",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
       "id": 558459,
       "league": "Serie A",
       "competition_code": "SA",
@@ -579,6 +568,17 @@
       "confidence": null
     },
     {
+      "id": 558468,
+      "league": "Serie A",
+      "competition_code": "SA",
+      "date": "2027-01-06T14:00:00Z",
+      "status": "TIMED",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
       "id": 558466,
       "league": "Serie A",
       "competition_code": "SA",
@@ -586,17 +586,6 @@
       "status": "TIMED",
       "home": "Atalanta BC",
       "away": "Como 1907",
-      "pick": "Model pending",
-      "confidence": null
-    },
-    {
-      "id": 560740,
-      "league": "Premier League",
-      "competition_code": "PL",
-      "date": "2027-01-06T19:30:00Z",
-      "status": "TIMED",
-      "home": "Crystal Palace FC",
-      "away": "Chelsea FC",
       "pick": "Model pending",
       "confidence": null
     },
@@ -619,6 +608,17 @@
       "status": "TIMED",
       "home": "Fulham FC",
       "away": "Tottenham Hotspur FC",
+      "pick": "Model pending",
+      "confidence": null
+    },
+    {
+      "id": 560740,
+      "league": "Premier League",
+      "competition_code": "PL",
+      "date": "2027-01-06T19:30:00Z",
+      "status": "TIMED",
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
       "pick": "Model pending",
       "confidence": null
     },
